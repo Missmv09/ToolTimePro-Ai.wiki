@@ -118,6 +118,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
+| `/api/jenny-pro/provision-number` | `POST` | `src/app/api/jenny-pro/provision-number/route.js` |
 | `/api/jenny-pro/settings` | `GET` `POST` | `src/app/api/jenny-pro/settings/route.js` |
 | `/api/jenny-pro/sms-webhook` | `POST` | `src/app/api/jenny-pro/sms-webhook/route.js` |
 | `/api/jenny-pro/voice` | `POST` | `src/app/api/jenny-pro/voice/route.js` |
@@ -301,6 +302,6 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 105 routes across 37 groups
+> **Total endpoints:** 106 routes across 37 groups
 
 _Last generated: 2026-06-21_
