@@ -16,6 +16,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | `/api/admin/companies` | `GET` `POST` | `src/app/api/admin/companies/route.ts` |
 | `/api/admin/companies/[id]` | `GET` | `src/app/api/admin/companies/[id]/route.ts` |
 | `/api/admin/companies/[id]/actions` | `POST` | `src/app/api/admin/companies/[id]/actions/route.ts` |
+| `/api/admin/companies/grant-beta` | `POST` | `src/app/api/admin/companies/grant-beta/route.ts` |
 | `/api/admin/settings/admins` | `GET` `POST` `DELETE` | `src/app/api/admin/settings/admins/route.ts` |
 | `/api/admin/stats` | `GET` | `src/app/api/admin/stats/route.ts` |
 | `/api/admin/verify` | `GET` | `src/app/api/admin/verify/route.ts` |
@@ -63,6 +64,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | Endpoint | Methods | Source |
 |----------|---------|--------|
 | `/api/checkout` | `GET` | `src/app/api/checkout/route.js` |
+| `/api/checkout/provision` | `POST` | `src/app/api/checkout/provision/route.js` |
 | `/api/checkout/session` | `GET` | `src/app/api/checkout/session/route.js` |
 
 ## Google Calendar
@@ -73,7 +75,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | `/api/google-calendar/connect` | `POST` | `src/app/api/google-calendar/connect/route.js` |
 | `/api/google-calendar/disconnect` | `POST` | `src/app/api/google-calendar/disconnect/route.js` |
 | `/api/google-calendar/sync` | `POST` | `src/app/api/google-calendar/sync/route.js` |
-| `/api/google-calendar/sync-all` | `GET`, `POST` | `src/app/api/google-calendar/sync-all/route.js` |
+| `/api/google-calendar/sync-all` | `GET` `POST` | `src/app/api/google-calendar/sync-all/route.js` |
 
 ## Help
 
@@ -94,6 +96,12 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | `/api/invoice/pay` | `POST` | `src/app/api/invoice/pay/route.ts` |
 | `/api/invoice/send` | `POST` | `src/app/api/invoice/send/route.ts` |
 
+## Jenny
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/jenny/reschedule` | `POST` | `src/app/api/jenny/reschedule/route.ts` |
+
 ## Jenny Actions
 
 | Endpoint | Methods | Source |
@@ -112,12 +120,16 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 |----------|---------|--------|
 | `/api/jenny-pro/settings` | `GET` `POST` | `src/app/api/jenny-pro/settings/route.js` |
 | `/api/jenny-pro/sms-webhook` | `POST` | `src/app/api/jenny-pro/sms-webhook/route.js` |
+| `/api/jenny-pro/voice` | `POST` | `src/app/api/jenny-pro/voice/route.js` |
+| `/api/jenny-pro/voice/after-dial` | `POST` | `src/app/api/jenny-pro/voice/after-dial/route.js` |
+| `/api/jenny-pro/voice/gather` | `POST` | `src/app/api/jenny-pro/voice/gather/route.js` |
 
 ## Jobs
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
 | `/api/jobs/assign` | `POST` | `src/app/api/jobs/assign/route.ts` |
+| `/api/jobs/delete` | `POST` | `src/app/api/jobs/delete/route.ts` |
 | `/api/jobs/list` | `GET` | `src/app/api/jobs/list/route.ts` |
 | `/api/jobs/save` | `POST` | `src/app/api/jobs/save/route.ts` |
 
@@ -244,6 +256,13 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | `/api/team-member/toggle-status` | `POST` | `src/app/api/team-member/toggle-status/route.ts` |
 | `/api/team-member/update-email` | `POST` | `src/app/api/team-member/update-email/route.ts` |
 
+## Track
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/track/[token]` | `GET` | `src/app/api/track/[token]/route.ts` |
+| `/api/track/send` | `POST` | `src/app/api/track/send/route.ts` |
+
 ## Trial Reminders
 
 | Endpoint | Methods | Source |
@@ -281,6 +300,6 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 94 routes across 35 groups
+> **Total endpoints:** 104 routes across 37 groups
 
-_Last generated: 2026-05-31_
+_Last generated: 2026-06-21_

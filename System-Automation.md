@@ -18,7 +18,8 @@ These run automatically on a schedule defined in `netlify.toml`:
 | **workforce-compliance-cron** | `0 7 * * 1` | Workforce Compliance — runs every Monday at 7am UTC. Checks: cert expirations, insurance expiry, missing W-9s, classification review cycles, contract end dates |
 | **daily-business-cron** | `0 7 * * *` | Daily Business Checks — runs every day at 7am UTC. Checks: quote expirations, contractor payment approvals, compliance alert escalation, review requests |
 | **trial-reminders-cron** | `0 9 * * *` | Trial Reminders — runs once per day at 9am UTC. Sends trial welcome, reminder, and expiration emails |
-| **supabase-keepalive-cron** | `0 6 */3 * *` | Supabase Keep-Alive — runs every 3 days at 6am UTC. Pings Supabase to prevent free-tier project from pausing (7-day inactivity limit) |
+| **supabase-keepalive-cron** | `0 6 */3 * *` | Supabase Keep-Alive — runs every 3 days at 6am UTC. Pings every configured Supabase project (Prod + Sandbox) in one run with a real SQL query to prevent free-tier projects from pausing (7-day inactivity limit). Set SUPABASE_SANDBOX_URL / SUPABASE_SANDBOX_KEY to include sandbox. |
+| **calendar-sync-cron** | `*/30 * * * *` | Google Calendar Sync — runs every 30 minutes. Pushes each connected user's upcoming (next 30 days) jobs to their Google Calendar so the sync is automatic without clicking "Sync Now". |
 
 ### Schedule Reference
 
@@ -46,6 +47,7 @@ All functions live in `netlify/functions/` and are deployed automatically:
 | **ai-quote** | On-demand |  |
 | **ai-review** | On-demand |  |
 | **booking-store** | On-demand |  |
+| **calendar-sync-cron** | Scheduled |  |
 | **checkout** | On-demand |  |
 | **daily-business-cron** | Scheduled |  |
 | **hr-law-update-cron** | Scheduled |  |
@@ -57,6 +59,6 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 ---
 
-> **Total:** 6 scheduled jobs, 9 on-demand functions
+> **Total:** 7 scheduled jobs, 9 on-demand functions
 
-_Last generated: 2026-05-31_
+_Last generated: 2026-06-21_
