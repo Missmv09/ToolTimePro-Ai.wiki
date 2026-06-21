@@ -261,6 +261,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | Endpoint | Methods | Source |
 |----------|---------|--------|
 | `/api/track/[token]` | `GET` | `src/app/api/track/[token]/route.ts` |
+| `/api/track/location` | `POST` | `src/app/api/track/location/route.ts` |
 | `/api/track/send` | `POST` | `src/app/api/track/send/route.ts` |
 
 ## Trial Reminders
@@ -300,6 +301,6 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 104 routes across 37 groups
+> **Total endpoints:** 105 routes across 37 groups
 
 _Last generated: 2026-06-21_
