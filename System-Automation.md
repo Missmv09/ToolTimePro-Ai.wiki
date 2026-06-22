@@ -61,4 +61,4 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 > **Total:** 7 scheduled jobs, 9 on-demand functions
 
-_Last generated: 2026-06-21_
+_Last generated: 2026-06-22_
