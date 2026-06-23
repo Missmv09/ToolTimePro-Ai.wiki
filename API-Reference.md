@@ -122,8 +122,8 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | `/api/jenny-pro/port-status` | `POST` | `src/app/api/jenny-pro/port-status/route.js` |
 | `/api/jenny-pro/provision-number` | `POST` | `src/app/api/jenny-pro/provision-number/route.js` |
 | `/api/jenny-pro/settings` | `GET` `POST` | `src/app/api/jenny-pro/settings/route.js` |
-| `/api/jenny-pro/sms-webhook` | `POST` | `src/app/api/jenny-pro/sms-webhook/route.js` |
-| `/api/jenny-pro/voice` | `POST` | `src/app/api/jenny-pro/voice/route.js` |
+| `/api/jenny-pro/sms-webhook` | `GET` `POST` | `src/app/api/jenny-pro/sms-webhook/route.js` |
+| `/api/jenny-pro/voice` | `GET` `POST` | `src/app/api/jenny-pro/voice/route.js` |
 | `/api/jenny-pro/voice/after-dial` | `POST` | `src/app/api/jenny-pro/voice/after-dial/route.js` |
 | `/api/jenny-pro/voice/gather` | `POST` | `src/app/api/jenny-pro/voice/gather/route.js` |
 
@@ -306,4 +306,4 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 > **Total endpoints:** 108 routes across 37 groups
 
-_Last generated: 2026-06-22_
+_Last generated: 2026-06-23_
