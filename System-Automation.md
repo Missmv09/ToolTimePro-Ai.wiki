@@ -20,6 +20,7 @@ These run automatically on a schedule defined in `netlify.toml`:
 | **trial-reminders-cron** | `0 9 * * *` | Trial Reminders — runs once per day at 9am UTC. Sends trial welcome, reminder, and expiration emails |
 | **supabase-keepalive-cron** | `0 6 */3 * *` | Supabase Keep-Alive — runs every 3 days at 6am UTC. Pings every configured Supabase project (Prod + Sandbox) in one run with a real SQL query to prevent free-tier projects from pausing (7-day inactivity limit). Set SUPABASE_SANDBOX_URL / SUPABASE_SANDBOX_KEY to include sandbox. |
 | **calendar-sync-cron** | `*/30 * * * *` | Google Calendar Sync — runs every 30 minutes. Pushes each connected user's upcoming (next 30 days) jobs to their Google Calendar so the sync is automatic without clicking "Sync Now". |
+| **appointment-reminders-cron** | `0 * * * *` | Appointment Reminders + Post-Job Follow-ups — runs hourly. Texts customers a reminder the day before a job, and a thank-you + review request after a job is completed (once per job, SMS-consented customers only). |
 
 ### Schedule Reference
 
@@ -46,6 +47,7 @@ All functions live in `netlify/functions/` and are deployed automatically:
 | **ai-photo-analysis** | On-demand |  |
 | **ai-quote** | On-demand |  |
 | **ai-review** | On-demand |  |
+| **appointment-reminders-cron** | Scheduled |  |
 | **booking-store** | On-demand |  |
 | **calendar-sync-cron** | Scheduled |  |
 | **checkout** | On-demand |  |
@@ -59,6 +61,6 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 ---
 
-> **Total:** 7 scheduled jobs, 9 on-demand functions
+> **Total:** 8 scheduled jobs, 9 on-demand functions
 
 _Last generated: 2026-06-23_
