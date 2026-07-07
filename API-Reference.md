@@ -94,6 +94,7 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 | Endpoint | Methods | Source |
 |----------|---------|--------|
 | `/api/invoice/pay` | `POST` | `src/app/api/invoice/pay/route.ts` |
+| `/api/invoice/public` | `GET` | `src/app/api/invoice/public/route.ts` |
 | `/api/invoice/send` | `POST` | `src/app/api/invoice/send/route.ts` |
 
 ## Jenny
@@ -305,6 +306,6 @@ Complete list of ToolTime Pro API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 109 routes across 37 groups
+> **Total endpoints:** 110 routes across 37 groups
 
-_Last generated: 2026-07-04_
+_Last generated: 2026-07-07_
