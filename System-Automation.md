@@ -3,7 +3,7 @@
 <!-- AUTO-GENERATED from netlify.toml and netlify/functions/ — do not edit manually -->
 <!-- To update: modify cron schedules or functions, then run: node scripts/generate-wiki.js -->
 
-ToolTime Pro runs automated background tasks via Netlify Scheduled Functions and serverless endpoints.
+Task Iguana runs automated background tasks via Netlify Scheduled Functions and serverless endpoints.
 
 ---
 
@@ -63,4 +63,4 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 > **Total:** 8 scheduled jobs, 9 on-demand functions
 
-_Last generated: 2026-07-12_
+_Last generated: 2026-07-21_
