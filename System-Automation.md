@@ -21,8 +21,8 @@ These run automatically on a schedule defined in `netlify.toml`:
 | **supabase-keepalive-cron** | `0 6 */3 * *` | Supabase Keep-Alive — runs every 3 days at 6am UTC. Pings every configured Supabase project (Prod + Sandbox) in one run with a real SQL query to prevent free-tier projects from pausing (7-day inactivity limit). Set SUPABASE_SANDBOX_URL / SUPABASE_SANDBOX_KEY to include sandbox. |
 | **calendar-sync-cron** | `*/30 * * * *` | Google Calendar Sync — runs every 30 minutes. Pushes each connected user's upcoming (next 30 days) jobs to their Google Calendar so the sync is automatic without clicking "Sync Now". |
 | **growth-metrics-cron** | `0 5 * * *` | Growth Funnel Snapshot — runs daily at 5am UTC. Records one row per day in growth_metrics_daily: leads captured by source, signups, trials, paid accounts, and the derived conversion rates. This is the time series the growth agent planner reads. Runs before the other daily crons so the snapshot reflects a settled previous day. |
-| **growth-agent-plan-cron** | `0 6 * * 1` | Growth Agent Planner — runs Mondays at 6am UTC. Reads the funnel time series, past experiment outcomes, and the content inventory, then proposes a ranked week of work into growth_tasks with status 'proposed'. It only proposes — nothing reaches the public until a human approves it in /admin/growth. Skips itself when unreviewed proposals are already pending, so the queue never becomes a backlog. |
-| **growth-agent-generate-cron** | `0 7 * * 1-5` | Growth Agent Generator — runs weekdays at 7am UTC. Turns *approved* tasks into draft assets. Approved only: generating for an unreviewed proposal spends tokens on work that may be rejected, and puts a finished-looking draft in front of the reviewer that biases the decision. |
+| **growth-agent-plan-cron** | `0 6 * * 1` | Growth Agent Planner — runs Mondays at 6am UTC. Fires growth-agent-plan-background, which reads the funnel time series, past experiment outcomes, and the content inventory, then proposes a ranked week of work into growth_tasks with status 'proposed'. It only proposes — nothing reaches the public until a human approves it in /admin/growth.  The work lives in a *background* function because scheduled functions cap at 30s and synchronous ones at 10s, while an Opus planning call runs longer than both. Background functions get 15 minutes. |
+| **growth-agent-generate-cron** | `0 7 * * 1-5` | Growth Agent Generator — runs weekdays at 7am UTC. Fires growth-agent-generate-background, which turns *approved* tasks into draft assets. Approved only: generating for an unreviewed proposal spends tokens on work that may be rejected, and puts a finished-looking draft in front of the reviewer that biases the decision.  Background function for the same timeout reason as the planner — it makes up to three sequential AI calls. |
 | **appointment-reminders-cron** | `0 16 * * *` | Appointment Reminders + Post-Job Follow-ups — runs once daily (16:00 UTC). Texts customers a reminder the day before a job, and a thank-you + review request after a job is completed. Runs once a day so a customer gets at most one reminder (the day before), even independent of the per-job "sent" flag. |
 
 ### Schedule Reference
@@ -55,7 +55,9 @@ All functions live in `netlify/functions/` and are deployed automatically:
 | **calendar-sync-cron** | Scheduled |  |
 | **checkout** | On-demand |  |
 | **daily-business-cron** | Scheduled |  |
+| **growth-agent-generate-background** | On-demand | Record why a task could not be generated. |
 | **growth-agent-generate-cron** | Scheduled |  |
+| **growth-agent-plan-background** | On-demand |  |
 | **growth-agent-plan-cron** | Scheduled |  |
 | **growth-metrics-cron** | Scheduled |  |
 | **hr-law-update-cron** | Scheduled |  |
@@ -67,6 +69,6 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 ---
 
-> **Total:** 11 scheduled jobs, 9 on-demand functions
+> **Total:** 11 scheduled jobs, 11 on-demand functions
 
 _Last generated: 2026-08-18_
