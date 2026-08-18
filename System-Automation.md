@@ -20,6 +20,7 @@ These run automatically on a schedule defined in `netlify.toml`:
 | **trial-reminders-cron** | `0 9 * * *` | Trial Reminders — runs once per day at 9am UTC. Sends trial welcome, reminder, and expiration emails |
 | **supabase-keepalive-cron** | `0 6 */3 * *` | Supabase Keep-Alive — runs every 3 days at 6am UTC. Pings every configured Supabase project (Prod + Sandbox) in one run with a real SQL query to prevent free-tier projects from pausing (7-day inactivity limit). Set SUPABASE_SANDBOX_URL / SUPABASE_SANDBOX_KEY to include sandbox. |
 | **calendar-sync-cron** | `*/30 * * * *` | Google Calendar Sync — runs every 30 minutes. Pushes each connected user's upcoming (next 30 days) jobs to their Google Calendar so the sync is automatic without clicking "Sync Now". |
+| **growth-metrics-cron** | `0 5 * * *` | Growth Funnel Snapshot — runs daily at 5am UTC. Records one row per day in growth_metrics_daily: leads captured by source, signups, trials, paid accounts, and the derived conversion rates. This is the time series the growth agent planner reads. Runs before the other daily crons so the snapshot reflects a settled previous day. |
 | **appointment-reminders-cron** | `0 16 * * *` | Appointment Reminders + Post-Job Follow-ups — runs once daily (16:00 UTC). Texts customers a reminder the day before a job, and a thank-you + review request after a job is completed. Runs once a day so a customer gets at most one reminder (the day before), even independent of the per-job "sent" flag. |
 
 ### Schedule Reference
@@ -52,6 +53,7 @@ All functions live in `netlify/functions/` and are deployed automatically:
 | **calendar-sync-cron** | Scheduled |  |
 | **checkout** | On-demand |  |
 | **daily-business-cron** | Scheduled |  |
+| **growth-metrics-cron** | Scheduled |  |
 | **hr-law-update-cron** | Scheduled |  |
 | **jenny-actions-cron** | Scheduled |  |
 | **stripe-price-management** | On-demand | Stripe Price Management — Admin-only Netlify Function |
@@ -61,6 +63,6 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 ---
 
-> **Total:** 8 scheduled jobs, 9 on-demand functions
+> **Total:** 9 scheduled jobs, 9 on-demand functions
 
-_Last generated: 2026-08-17_
+_Last generated: 2026-08-18_

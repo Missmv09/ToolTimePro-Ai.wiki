@@ -77,6 +77,13 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/google-calendar/sync` | `POST` | `src/app/api/google-calendar/sync/route.js` |
 | `/api/google-calendar/sync-all` | `GET` `POST` | `src/app/api/google-calendar/sync-all/route.js` |
 
+## Growth
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/growth/lead` | `POST` | `src/app/api/growth/lead/route.ts` |
+| `/api/growth/metrics` | `GET` | `src/app/api/growth/metrics/route.ts` |
+
 ## Help
 
 | Endpoint | Methods | Source |
@@ -306,6 +313,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 110 routes across 37 groups
+> **Total endpoints:** 112 routes across 38 groups
 
-_Last generated: 2026-08-17_
+_Last generated: 2026-08-18_
