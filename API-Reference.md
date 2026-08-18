@@ -17,6 +17,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/admin/companies/[id]` | `GET` | `src/app/api/admin/companies/[id]/route.ts` |
 | `/api/admin/companies/[id]/actions` | `POST` | `src/app/api/admin/companies/[id]/actions/route.ts` |
 | `/api/admin/companies/grant-beta` | `POST` | `src/app/api/admin/companies/grant-beta/route.ts` |
+| `/api/admin/growth` | `GET` `PATCH` | `src/app/api/admin/growth/route.ts` |
 | `/api/admin/settings/admins` | `GET` `POST` `DELETE` | `src/app/api/admin/settings/admins/route.ts` |
 | `/api/admin/stats` | `GET` | `src/app/api/admin/stats/route.ts` |
 | `/api/admin/verify` | `GET` | `src/app/api/admin/verify/route.ts` |
@@ -81,8 +82,11 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
+| `/api/growth/agent/generate` | `GET` | `src/app/api/growth/agent/generate/route.ts` |
+| `/api/growth/agent/plan` | `GET` | `src/app/api/growth/agent/plan/route.ts` |
 | `/api/growth/lead` | `POST` | `src/app/api/growth/lead/route.ts` |
 | `/api/growth/metrics` | `GET` | `src/app/api/growth/metrics/route.ts` |
+| `/api/growth/unsubscribe` | `POST` | `src/app/api/growth/unsubscribe/route.ts` |
 
 ## Help
 
@@ -313,6 +317,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 112 routes across 38 groups
+> **Total endpoints:** 116 routes across 38 groups
 
 _Last generated: 2026-08-18_
