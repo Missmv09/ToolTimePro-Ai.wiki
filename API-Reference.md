@@ -88,6 +88,12 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/growth/metrics` | `GET` | `src/app/api/growth/metrics/route.ts` |
 | `/api/growth/unsubscribe` | `POST` | `src/app/api/growth/unsubscribe/route.ts` |
 
+## Health
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/health` | `GET` | `src/app/api/health/route.js` |
+
 ## Help
 
 | Endpoint | Methods | Source |
@@ -317,6 +323,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 116 routes across 38 groups
+> **Total endpoints:** 117 routes across 39 groups
 
 _Last generated: 2026-08-18_
