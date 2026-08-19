@@ -124,6 +124,12 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 |----------|---------|--------|
 | `/api/jenny-actions` | `GET` `POST` | `src/app/api/jenny-actions/route.ts` |
 
+## Jenny Digest
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/jenny-digest` | `GET` | `src/app/api/jenny-digest/route.ts` |
+
 ## Jenny Exec
 
 | Endpoint | Methods | Source |
@@ -321,6 +327,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 115 routes across 39 groups
+> **Total endpoints:** 116 routes across 40 groups
 
 _Last generated: 2026-08-19_
