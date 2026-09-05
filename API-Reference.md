@@ -140,6 +140,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
+| `/api/jenny-pro/conversations` | `POST` | `src/app/api/jenny-pro/conversations/route.js` |
 | `/api/jenny-pro/port-request` | `GET` `POST` | `src/app/api/jenny-pro/port-request/route.js` |
 | `/api/jenny-pro/port-status` | `POST` | `src/app/api/jenny-pro/port-status/route.js` |
 | `/api/jenny-pro/provision-number` | `POST` | `src/app/api/jenny-pro/provision-number/route.js` |
@@ -327,6 +328,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 116 routes across 40 groups
+> **Total endpoints:** 117 routes across 40 groups
 
-_Last generated: 2026-08-21_
+_Last generated: 2026-09-05_
