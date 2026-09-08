@@ -108,8 +108,10 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
+| `/api/invoice/charge-card` | `POST` | `src/app/api/invoice/charge-card/route.js` |
 | `/api/invoice/pay` | `POST` | `src/app/api/invoice/pay/route.ts` |
 | `/api/invoice/public` | `GET` | `src/app/api/invoice/public/route.ts` |
+| `/api/invoice/receipt` | `POST` | `src/app/api/invoice/receipt/route.js` |
 | `/api/invoice/send` | `POST` | `src/app/api/invoice/send/route.ts` |
 
 ## Jenny
@@ -217,6 +219,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | Endpoint | Methods | Source |
 |----------|---------|--------|
 | `/api/reviews` | `GET` `POST` | `src/app/api/reviews/route.js` |
+| `/api/reviews/dispatch` | `GET` | `src/app/api/reviews/dispatch/route.ts` |
 | `/api/reviews/track` | `GET` | `src/app/api/reviews/track/route.ts` |
 
 ## Routes
@@ -263,6 +266,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 | Endpoint | Methods | Source |
 |----------|---------|--------|
+| `/api/stripe/checkout/confirm` | `POST` | `src/app/api/stripe/checkout/confirm/route.ts` |
 | `/api/stripe/connect` | `POST` | `src/app/api/stripe/connect/route.js` |
 | `/api/stripe/connect/callback` | `POST` | `src/app/api/stripe/connect/callback/route.js` |
 | `/api/stripe/connect/status` | `GET` | `src/app/api/stripe/connect/status/route.js` |
@@ -328,6 +332,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 117 routes across 40 groups
+> **Total endpoints:** 121 routes across 40 groups
 
-_Last generated: 2026-09-05_
+_Last generated: 2026-09-08_
