@@ -334,4 +334,4 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 > **Total endpoints:** 121 routes across 40 groups
 
-_Last generated: 2026-09-08_
+_Last generated: 2026-09-09_
