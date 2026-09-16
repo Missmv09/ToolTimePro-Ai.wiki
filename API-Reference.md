@@ -201,6 +201,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/quote/notify-cancellation` | `POST` | `src/app/api/quote/notify-cancellation/route.ts` |
 | `/api/quote/notify-scheduling` | `POST` | `src/app/api/quote/notify-scheduling/route.ts` |
 | `/api/quote/public` | `GET` | `src/app/api/quote/public/route.ts` |
+| `/api/quote/remind` | `POST` | `src/app/api/quote/remind/route.ts` |
 | `/api/quote/request-scheduling` | `POST` | `src/app/api/quote/request-scheduling/route.ts` |
 | `/api/quote/respond` | `POST` | `src/app/api/quote/respond/route.ts` |
 | `/api/quote/save` | `POST` | `src/app/api/quote/save/route.ts` |
@@ -332,6 +333,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 121 routes across 40 groups
+> **Total endpoints:** 122 routes across 40 groups
 
-_Last generated: 2026-09-09_
+_Last generated: 2026-09-16_
