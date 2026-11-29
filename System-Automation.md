@@ -26,6 +26,7 @@ These run automatically on a schedule defined in `netlify.toml`:
 | **jenny-digest-cron** | `0 15 * * 1` | Jenny Weekly Digest — runs Mondays at 15:00 UTC. Emails each company a receipt of the autonomous work Jenny did last week, covering the seven complete days before the run. Jenny's actions are invisible by nature; this is the only place they become legible. |
 | **appointment-reminders-cron** | `0 16 * * *` | Appointment Reminders + Post-Job Follow-ups — runs once daily (16:00 UTC). Texts customers a reminder the day before a job, and a thank-you + review request after a job is completed. Runs once a day so a customer gets at most one reminder (the day before), even independent of the per-job "sent" flag. |
 | **review-requests-cron** | `*/15 * * * *` | Review Request Dispatcher — runs every 15 minutes. Sends the review requests queued by the after-payment pipeline (paid invoice) and by job completion, each due companies.review_delay_hours (default 2h) after the event. Also queues newly completed jobs. The daily appointment-reminders follow-up remains as a backstop. |
+| **running-long-cron** | `*/15 * * * *` | Job Step Running Long — runs every 15 minutes. Notifies owners/admins when the checklist step a clocked-in worker is on has run past max(2x typical, typical + 20 min). Once per step (overdue_alerted_at). |
 
 ### Schedule Reference
 
@@ -66,6 +67,7 @@ All functions live in `netlify/functions/` and are deployed automatically:
 | **jenny-actions-cron** | Scheduled |  |
 | **jenny-digest-cron** | Scheduled |  |
 | **review-requests-cron** | Scheduled |  |
+| **running-long-cron** | Scheduled |  |
 | **stripe-price-management** | On-demand | Stripe Price Management — Admin-only Netlify Function |
 | **supabase-keepalive-cron** | Scheduled |  |
 | **trial-reminders-cron** | Scheduled |  |
@@ -73,6 +75,6 @@ All functions live in `netlify/functions/` and are deployed automatically:
 
 ---
 
-> **Total:** 13 scheduled jobs, 11 on-demand functions
+> **Total:** 14 scheduled jobs, 11 on-demand functions
 
-_Last generated: 2026-11-23_
+_Last generated: 2026-11-29_

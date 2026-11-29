@@ -68,6 +68,12 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/checkout/provision` | `POST` | `src/app/api/checkout/provision/route.js` |
 | `/api/checkout/session` | `GET` | `src/app/api/checkout/session/route.js` |
 
+## Crew
+
+| Endpoint | Methods | Source |
+|----------|---------|--------|
+| `/api/crew/running-long` | `GET` | `src/app/api/crew/running-long/route.ts` |
+
 ## Google Calendar
 
 | Endpoint | Methods | Source |
@@ -333,6 +339,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 122 routes across 40 groups
+> **Total endpoints:** 123 routes across 41 groups
 
-_Last generated: 2026-11-23_
+_Last generated: 2026-11-29_
