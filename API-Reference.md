@@ -18,6 +18,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/admin/companies/[id]/actions` | `POST` | `src/app/api/admin/companies/[id]/actions/route.ts` |
 | `/api/admin/companies/grant-beta` | `POST` | `src/app/api/admin/companies/grant-beta/route.ts` |
 | `/api/admin/growth` | `GET` `PATCH` | `src/app/api/admin/growth/route.ts` |
+| `/api/admin/jenny-usage` | `GET` | `src/app/api/admin/jenny-usage/route.ts` |
 | `/api/admin/settings/admins` | `GET` `POST` `DELETE` | `src/app/api/admin/settings/admins/route.ts` |
 | `/api/admin/stats` | `GET` | `src/app/api/admin/stats/route.ts` |
 | `/api/admin/verify` | `GET` | `src/app/api/admin/verify/route.ts` |
@@ -155,6 +156,7 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 | `/api/jenny-pro/reminders` | `GET` | `src/app/api/jenny-pro/reminders/route.js` |
 | `/api/jenny-pro/settings` | `GET` `POST` | `src/app/api/jenny-pro/settings/route.js` |
 | `/api/jenny-pro/sms-webhook` | `GET` `POST` | `src/app/api/jenny-pro/sms-webhook/route.js` |
+| `/api/jenny-pro/usage-alerts` | `GET` | `src/app/api/jenny-pro/usage-alerts/route.js` |
 | `/api/jenny-pro/voice` | `GET` `POST` | `src/app/api/jenny-pro/voice/route.js` |
 | `/api/jenny-pro/voice/after-dial` | `POST` | `src/app/api/jenny-pro/voice/after-dial/route.js` |
 | `/api/jenny-pro/voice/gather` | `POST` | `src/app/api/jenny-pro/voice/gather/route.js` |
@@ -339,6 +341,6 @@ Complete list of Task Iguana API endpoints, auto-generated from source code.
 
 ---
 
-> **Total endpoints:** 123 routes across 41 groups
+> **Total endpoints:** 125 routes across 41 groups
 
-_Last generated: 2026-11-29_
+_Last generated: 2026-12-14_
